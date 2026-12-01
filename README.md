@@ -1,21 +1,19 @@
 # Trustworthy AI Through Explainability: A Systematic Review of XAI Techniques and Their Role in Safety-Critical Domains
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![PRISMA 2020](https://img.shields.io/badge/PRISMA-2020%20Compliant-blue)](https://www.prisma-statement.org/)
 [![Studies Included](https://img.shields.io/badge/Studies%20Included-188-green)]()
 [![Domains](https://img.shields.io/badge/Domains-5-orange)]()
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19570781.svg)](https://doi.org/10.5281/zenodo.19570781)
 
-[![PRISMA 188 Screening](https://img.shields.io/badge/Download-PRISMA_188_Screening-blue?style=for-the-badge&logo=github)](https://github.com/aliakarma/XAI-Systematic-Review-2026/blob/master/data/extraction/XAI_188_PRISMA_Screening.xlsx)
-
 [![References Final](https://img.shields.io/badge/Download-References_Final-green?style=for-the-badge&logo=github)](https://github.com/aliakarma/XAI-Systematic-Review-2026/blob/master/data/extraction/XAI_188_References_Final_18col.xlsx)
 
-[![PRISMA 228 Full](https://img.shields.io/badge/Download-PRISMA_228_Full-orange?style=for-the-badge&logo=github)](https://github.com/aliakarma/XAI-Systematic-Review-2026/blob/master/data/extraction/XAI_228_PRISMA_Full_Screening.xlsx)
 
 ---
 
 ## Overview
+
+This repository accompanied an unpublished manuscript titled "Trustworthy AI Through Explainability: A Systematic Review of XAI Techniques and Their Role in Safety-Critical Domains". The manuscript was not published and is not under review anywhere. The authors withdraw its description as a PRISMA 2020 systematic review and every number derived from that description, including the 188 included studies, the screening counts (228 records), the inter-rater agreement (kappa = 0.823), and the trend charts. These numbers do not rest on a documented screening. The files in this repository must not be cited as a systematic review or used as screening data. The work has been replaced by a narrative review.
 
 This repository contains all supplementary data, figures, and bibliography for the above systematic review, published in 2026.
 
