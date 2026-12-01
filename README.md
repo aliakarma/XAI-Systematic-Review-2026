@@ -15,10 +15,6 @@
 
 This repository accompanied an unpublished manuscript titled "Trustworthy AI Through Explainability: A Systematic Review of XAI Techniques and Their Role in Safety-Critical Domains". The manuscript was not published and is not under review anywhere. The authors withdraw its description as a PRISMA 2020 systematic review and every number derived from that description, including the 188 included studies, the screening counts (228 records), the inter-rater agreement (kappa = 0.823), and the trend charts. These numbers do not rest on a documented screening. The files in this repository must not be cited as a systematic review or used as screening data. The work has been replaced by a narrative review.
 
-This repository contains all supplementary data, figures, and bibliography for the above systematic review, published in 2026.
-
-This PRISMA 2020-compliant review synthesises **188 peer-reviewed studies** on Explainable Artificial Intelligence (XAI) across five safety-critical domains: **healthcare, finance, cybersecurity, robotics, and agentic AI**.
-
 ---
 
 ## Repository Structure
